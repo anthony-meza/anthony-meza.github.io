@@ -12,39 +12,115 @@ html[data-theme="dark"] {
   --global-code-bg-color: #1e293b;     // Code block background (dark mode)
 }
 
-// 1. MOBILE: Compact horizontal bar
-@media (max-width: 575.98px) {
-  .profile {
-    display: flex !important;
-    align-items: center !important;
-    gap: 1rem !important;
-    width: 100% !important;
-    float: none !important;
-    margin-bottom: 1.5rem !important;
+/* ===== ABOUT PAGE SIDEBAR =====
+   All .about-* classes below are defined in _pages/about.md. */
+
+// Sizes, in one place
+$about-breakpoint: 768px; // narrower than this = phone layout
+$about-navbar-height: 57px; // theme's fixed navbar; the pinned sidebar sits below it
+$about-sidebar-width: 14rem; // left column on desktop
+$about-photo-desktop: 11rem;
+$about-photo-phone: 4.5rem;
+
+// Hide the theme's big name heading, but only on the page that has the sidebar.
+// (.post / .post-header come from the theme's about layout; .about-grid from _pages/about.md)
+.post:has(.about-grid) > .post-header {
+  display: none;
+}
+
+// --- Phones (default): sidebar is a compact row above the bio (see the <aside> in _pages/about.md) ---
+.about-sidebar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.about-photo {
+  display: block;
+  width: $about-photo-phone;
+}
+
+.about-id {
+  flex: 1 1 10rem; // name/affiliation fill the space beside the photo
+  min-width: 0;
+}
+
+.about-name {
+  margin: 0 0 0.25rem;
+  font-size: 1.3rem;
+}
+
+.about-affiliation {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--global-text-color-light);
+}
+
+// Location + social icons, with a thin line above
+.about-links {
+  flex-basis: 100%; // own full-width row on phones
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--global-divider-color);
+}
+
+.about-location {
+  margin: 0 0 0.5rem;
+  font-size: 0.9rem;
+  color: var(--global-text-color-light);
+}
+
+// Icon row from the social_links tag in _pages/about.md: each link is <a><i></i></a>, or <a><img></a> for custom logos
+.about-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.9rem;
+  font-size: 1.35rem; // icon size
+
+  a {
+    color: var(--global-text-color);
+
+    &:hover {
+      color: var(--global-theme-color);
+      text-decoration: none;
+    }
   }
 
-  // Container takes 22% of the bar
-  .profile figure {
-    width: 22% !important;
-    margin: 0 !important;
-    flex-shrink: 0 !important;
-  }
-
-  // Image fills 100% of that 22% container
-  .profile img {
-    width: 100% !important;
-    height: auto !important;
-    margin: 0 !important;
-  }
-
-  .profile .more-info {
-    margin: 0 !important;
+  img,
+  svg {
+    width: 1em;
+    height: 1em;
   }
 }
 
-// 2. DESKTOP: Normal al-folio layout, just a smaller photo
-@media (min-width: 576px) {
-  .profile {
-    width: 20% !important; // Default is 30%
+// --- Desktop: sidebar column + bio column; sidebar stays put while scrolling ---
+// (.about-grid is the outer <div> in _pages/about.md)
+@media (min-width: $about-breakpoint) {
+  .about-grid {
+    display: grid;
+    grid-template-columns: $about-sidebar-width minmax(0, 1fr);
+    gap: 2.5rem;
+  }
+
+  .about-sidebar {
+    display: block; // stack photo, name, links
+    position: sticky;
+    top: calc(#{$about-navbar-height} + 1.5rem);
+    align-self: start;
+    margin-bottom: 0;
+  }
+
+  .about-photo {
+    width: $about-photo-desktop;
+  }
+
+  .about-name {
+    margin-top: 0.75rem;
+  }
+
+  .about-links {
+    margin-top: 0.75rem;
   }
 }
