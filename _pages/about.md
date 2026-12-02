@@ -8,10 +8,14 @@ profile:
   align: right
   image: prof_pic.jpg
   image_circular: true # crops the image to make it circular
-  # more_info: >
-  #  <p>555 your office number</p>
-  #  <p>123 your address street</p>
-  #  <p>Your City, State 12345</p>
+  more_info: >
+    <p>
+      <strong>Anthony P. Meza</strong><br>
+      <strong>PhD Candidate</strong><br>
+      Department of Physical Oceanography<br>
+      MIT-WHOI Joint Program in Oceanography/<br> 
+      Applied Ocean Science and Engineering 
+    </p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
