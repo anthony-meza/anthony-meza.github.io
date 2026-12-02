@@ -1,0 +1,31 @@
+/* 1. MOBILE: Compact horizontal bar */
+@media (max-width: 575.98px) {
+  .profile {
+    display: flex !important;
+    align-items: center !important;
+    gap: 1rem !important;
+    width: 100% !important;
+    float: none !important;
+    margin-bottom: 1.5rem !important;
+  }
+
+  /* Photo takes up a small, natural fraction of the bar */
+  .profile figure,
+  .profile img {
+    width: 22% !important;
+    height: auto !important;
+    margin: 0 !important;
+    flex-shrink: 0 !important;
+  }
+
+  .profile .more-info {
+    margin: 0 !important;
+  }
+}
+
+/* 2. DESKTOP: Normal al-folio layout, just a smaller photo */
+@media (min-width: 576px) {
+  .profile {
+    width: 20% !important; /* Default is 30% */
+  }
+}
