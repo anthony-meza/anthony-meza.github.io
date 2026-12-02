@@ -24,6 +24,18 @@ jobs:
       - name: Prettier Check 🔎
         id: prettier
         run: npx prettier . --check
+      - name: How to fix 💡
+        # Only runs when the check above fails: prints the commands to fix formatting locally.
+        if: ${{ failure() && steps.prettier.conclusion == 'failure' }}
+        run: |
+          msg='Formatting issues found. To fix locally (needs Node.js, e.g. `brew install node`):
+            1. npm ci                  # one-time: installs Prettier + its Liquid plugin (@shopify/prettier-plugin-liquid) from package.json
+            2. npm run format          # reformats files using the repo settings in .prettierrc
+            3. npm run lint:prettier   # optional: re-run this check
+            4. commit and push the changes'
+          echo "::error title=Prettier check failed::Run 'npm ci' once, then 'npm run format', then commit and push. See the job summary for details."
+          echo "$msg"
+          printf '### Prettier check failed\n\nTo fix locally (needs Node.js, e.g. `brew install node`):\n\n```bash\nnpm ci                  # one-time: installs Prettier + its Liquid plugin (@shopify/prettier-plugin-liquid)\nnpm run format          # reformats files using the repo settings in .prettierrc\nnpm run lint:prettier   # optional: re-run this check\n```\n\nThen commit and push. Editing on github.com skips this step, so small web edits can trip the check.\n' >> "$GITHUB_STEP_SUMMARY"
       - name: Create diff 📝
         # https://docs.github.com/en/actions/learn-github-actions/expressions#failure
         if: ${{ failure() }}
