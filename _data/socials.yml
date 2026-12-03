@@ -3,9 +3,9 @@
 # for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
 # These also show as icons in the about-page sidebar (see _pages/about.md).
 # TODO: replace the dummy values below with your real ones.
-email: your.name@example.com # your email address
-scholar_userid: YOUR_SCHOLAR_ID # the "user=" part of your Google Scholar profile URL
-github_username: your-github-username # your GitHub username
+email: ameza@mit.edu # your email address
+scholar_userid: XtGWPFMAAAAJ # the "user=" part of your Google Scholar profile URL
+github_username: anthony-meza # your GitHub username
 
 
 # Template examples, turned off:
