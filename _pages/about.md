@@ -56,13 +56,34 @@ latest_posts:
   <!-- RIGHT COLUMN: bio. markdown="1" lets you write normal Markdown inside; keep the blank lines. -->
   <div class="about-main" markdown="1">
 
-# About me
+## About Me
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am a Physical Oceanography PhD candidate in the MIT–WHOI Joint Program. My research focuses on how global ocean circulation and its drivers influence the distribution of heat and other tracers. I am particularly interested in identifying, quantifying, and understanding abyssal circulation variability over the modern era through numerical simulations and observations.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+Before starting my PhD, I earned an A.S. in Mathematics from Fullerton College and a B.S. in Mathematics from the University of California, Irvine.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+## Publications
+- Meza, A., & Gebbie, G. (2025). Wind-driven mid-depth Pacific cooling in a dynamically consistent ocean state estimate. Journal of Geophysical Research. Oceans, 130(10), e2025JC022462. https://doi.org/10.1029/2025JC022462
+
+## Invited Talks 
+- <a href="/files/AOML_Job_Presenation.pdf">"How the Ocean Redistributes Heat"</a>, Atlantic Oceanographic and Meteorological Laboratory, Virtual, May 2026.
+
+## Software 
+- [autocorrstats](https://github.com/anthony-meza/autocorrstats.git): power spectrum-based correlation significance testing for autocorrelated time series
+- [xndbc](https://github.com/anthony-meza/xndbc): (in development) xarray-based interface for pulling data from the National Data Buoy Center (NDBC)
+- [xharmonics](https://github.com/anthony-meza/xharmonics): (in development) xarray toolkit for harmonic analysis of ocean and climate datasets
+
+## Summer Schools & Workshops Attended
+- [ECCO Summer School 2025](https://ecco-summer-school.github.io/ecco-2025/), Asilomar Conference Grounds, Pacific Grove, CA, USA — May 19–30, 2025
+- [Tracer Mixing in Fluids Across Planetary Scales Summer School](https://brinmrc.umd.edu/sum24-tmfaps/), Brin Mathematics Research Center, University of Maryland, College Park, MD, USA — July 8–19, 2024
+
+## Outreach and Leadership
+  - Student Member of the American Meteorological Society Committee on Climate Variability and Change (2025 - Present) 
+  - Co-organizer of High Performance Data Analysis in Physical Oceanography Workshop (2024, [workshop repository can be found here](https://github.com/anthony-meza/WHOI-PO-HPC)) 
+  - JP ASK Graduate Application Mentor (2021 - Present)
+  - MIT-WHOI Joint Program Student Representative and Vice President (2022 - 2024)
+  - MIT-WHOI Summer Math Refresher Instructor (2023 - 2024)
+  - Co-organizer of the Graduate Climate Conference (2023)
 
   </div><!-- end bio -->
 </div><!-- end about-grid -->
