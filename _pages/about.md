@@ -46,7 +46,7 @@ latest_posts:
     </div>
     <!-- Location, then icon links. TODO: fill in "City, State". -->
     <div class="about-links">
-      <p class="about-location"><i class="fa-solid fa-location-dot"></i> City, State</p>
+      <p class="about-location"><i class="fa-solid fa-location-dot"></i> Cambridge, MA</p>
       <!-- social_links (jekyll-socials plugin) builds the icons from _data/socials.yml; edit that file to add/remove links. -->
       <div class="about-social">{% social_links %}</div>
     </div>
