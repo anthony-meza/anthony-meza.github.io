@@ -78,7 +78,7 @@ Before starting my PhD, I earned an A.S. in Mathematics from Fullerton College a
 - [Tracer Mixing in Fluids Across Planetary Scales Summer School](https://brinmrc.umd.edu/sum24-tmfaps/), Brin Mathematics Research Center, University of Maryland, College Park, MD, USA — July 8–19, 2024
 
 ## Outreach and Leadership
-  - Student Member of the American Meteorological Society Committee on Climate Variability and Change (2025 - Present) 
+  - Student Member of the American Meteorological Society Committee on Climate Variability and Change (2025 - 2026) 
   - Co-organizer of High Performance Data Analysis in Physical Oceanography Workshop (2024, [workshop repository can be found here](https://github.com/anthony-meza/WHOI-PO-HPC)) 
   - JP ASK Graduate Application Mentor (2021 - Present)
   - MIT-WHOI Joint Program Student Representative and Vice President (2022 - 2024)
