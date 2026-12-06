@@ -50,6 +50,7 @@ $about-photo-phone: 4.5rem;
 .about-name {
   margin: 0 0 0.25rem;
   font-size: 1.3rem;
+  font-weight: 700; // theme headings default to light (300)
 }
 
 .about-affiliation {
