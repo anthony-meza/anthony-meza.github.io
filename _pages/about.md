@@ -31,22 +31,22 @@ latest_posts:
 
   <!-- LEFT COLUMN: sidebar (see .about-sidebar in _sass/_custom-theme.scss) -->
   <aside class="about-sidebar">
-    <!-- Photo. "relative_url" turns the path into the site's full URL; to swap photos, just change the file name. -->
-    <img class="about-photo img-fluid z-depth-1 rounded-circle" src="{{ '/assets/img/headshot.jpeg' | relative_url }}" alt="Anthony P. Meza">
+    <!-- Photo, name, position, affiliation and location all come from _config.yml:
+         the name from `title:`, everything else from the `about_sidebar:` block. Edit them there. -->
+    {% assign sidebar = site.about_sidebar %}
+    <img class="about-photo img-fluid z-depth-1 rounded-circle" src="{{ sidebar.photo | relative_url }}" alt="{{ site.title }}">
 
-    <!-- Name and affiliation (<br> = line break) -->
     <div class="about-id">
-      <h2 class="about-name">Anthony P. Meza</h2>
+      <h2 class="about-name">{{ site.title }}</h2>
       <p class="about-affiliation">
-        <strong>PhD Candidate</strong><br>
-        Department of Physical Oceanography<br>
-        MIT-WHOI Joint Program in Oceanography/<br>
-        Applied Ocean Science and Engineering
+        <strong>{{ sidebar.position }}</strong>
+        {%- for line in sidebar.affiliation %}<br>
+        {{ line }}{% endfor %}
       </p>
     </div>
-    <!-- Location, then icon links. TODO: fill in "City, State". -->
+    <!-- Location, then icon links. -->
     <div class="about-links">
-      <p class="about-location"><i class="fa-solid fa-location-dot"></i> Cambridge, MA</p>
+      <p class="about-location"><i class="fa-solid fa-location-dot"></i> {{ sidebar.location }}</p>
       <!-- social_links (jekyll-socials plugin) builds the icons from _data/socials.yml; edit that file to add/remove links. -->
       <div class="about-social">{% social_links %}</div>
     </div>
